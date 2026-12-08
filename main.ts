@@ -1,13 +1,20 @@
-// Viral AI One-Line Jokes — make.fun entry
+// Viral AI One-Line Jokes — make.fun entry (v2 resubmit)
 // Writes one original one-line joke to <output>/entry.txt.
 // Node 22, standard library only. Fully deterministic: the same
 // bytes are produced on every run.
+//
+// v2 joke — replaces the screen-time line (dev rank 1207/5363, cut
+// from the 500-seat final heat): one scene, one named victim (Gary),
+// exact paired numbers (400 words in four seconds), and a closing
+// reversal that only fits this text: the AI judges the fiancee's own
+// reply as written by a better model. No "as an AI" / apology bit —
+// the brief's most obvious default.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const JOKE =
-  "My phone's screen time report is the only honest performance review I've ever received, and it says I'm excellent at nothing.";
+  "Gary asked the AI to write his wedding vows, and it produced 400 words in four seconds — then flagged his fiancée's reply as 'likely written by a better model.'";
 
 function fail(message: string): never {
   console.error(`error: ${message}`);
